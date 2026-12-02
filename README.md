@@ -9,7 +9,7 @@ This project showcases our UI/UX design created using Figma as part of the CP102
 - Figma
 
 ## 🔗 Figma Prototype
-[Click here to view the Project HCI Design](https://www.figma.com/design/dB9D0fDn8Jb4KMXWSF0dnx/Project-HCI--CP102-?node-id=0-1)
+[Click here to view the Project HCI Design]([https://www.figma.com/design/dB9D0fDn8Jb4KMXWSF0dnx/Project-HCI--CP102-?node-id=0-1](https://www.figma.com/proto/dB9D0fDn8Jb4KMXWSF0dnx/Project-HCI--CP102-?node-id=736-2534&t=9IBIDOFM0RWwNR8E-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=905%3A4564&show-proto-sidebar=1))
 
 ## 📂 Project Contents
 - UI/UX Design
