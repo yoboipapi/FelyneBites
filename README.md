@@ -25,3 +25,5 @@ https://www.figma.com/proto/dB9D0fDn8Jb4KMXWSF0dnx/Project-HCI--CP102-?node-id=7
 ---
 
 *Created as part of an academic project.*
+
+![Figma](https://img.shields.io/badge/Designed%20with-Figma-F24E1E?logo=figma&logoColor=white)
